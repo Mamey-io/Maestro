@@ -1,0 +1,15 @@
+{
+  "taskHash": "14c5df74c01fef1b04ec7d7db8d46c4d4e6a70ef75c8f41644d2a984a4bf0409",
+  "stepName": "generate_compliance_report",
+  "result": {
+    "success": true,
+    "summary": "Task completed",
+    "rawOutput": "{\"type\":\"result\",\"subtype\":\"success\",\"is_error\":false,\"duration_ms\":182041,\"duration_api_ms\":182041,\"result\":\"\\nCompiling compliance findings into a report. Gathering results from previous analysis steps.\\n\\nReading individual compliance check documents for detailed findings:\\n\\nReading additional verification reports to complete the analysis:\\n\\nCompiling the compliance report:\\n\\nCompiled the compliance report. Summary:\\n\\n## Summary\\n\\n**Report Created**: `FutureWampum/FutureWampumId/COMPREHENSIVE_COMPLIANCE_REPORT.md`\\n\\n### Findings\\n\\n**Overall Compliance**: 85% average across all services\\n\\n**Services Status**:\\n- ✅ Fully Compliant (3): DIDs (95%), AccessControls (95%), ZKPs (90%)\\n- ⚠️ Partially Compliant (3): Identities (85%), ApiGateway (80%), Credentials (75%)\\n- ⚠️ Not Analyzed (3): Notifications, Operations, Sagas\\n\\n**Critical Gaps Identified**:\\n1. Mamey.Blockchain.Node missing from all 6 core services (CRITICAL)\\n2. Credentials service: Missing DIDId property, Proof property, Blockchain anchoring (CRITICAL)\\n3. Identities service: 5 missing queries, 4 missing events (HIGH)\\n4. Blockchain integrations: LedgerIntegration and Government libraries missing (HIGH/MEDIUM)\\n\\n**Remediation Plan**:\\n- Priority 1 (Critical): 4 items - Blockchain.Node integration, Credentials fixes\\n- Priority 2 (High): 11 items - Missing queries/events, lifecycle management\\n- Priority 3 (Medium): 9 items - Blockchain enhancements, response aggregation\\n- Priority 4 (Low): 3 items - Supporting services analysis\\n\\nThe report includes:\\n- ✅ Detailed compliance status per service\\n- ✅ Missing layers analysis (none found - all services complete)\\n- ✅ Blockchain integration gaps with specific library mappings\\n- ✅ Naming discrepancy analysis (no issues found)\\n- ✅ Missing TDD requirements with file paths and line references\\n- ✅ Prioritized remediation plan with specific actions and file paths\\n\\nAll findings reference specific TDD line numbers and file paths for implementation.\",\"session_id\":\"c3dad532-8412-4f74-b349-172fb9815be3\",\"request_id\":\"daccceb5-7f61-476b-a0d3-2e82347af7df\"}\n"
+  },
+  "cachedAt": "2025-11-22T23:35:09.589Z",
+  "expiresAt": "2025-11-29T23:35:09.589Z",
+  "metadata": {
+    "prompt": "You are acting as the Architect agent in the Mamey Framework workspace.\n\n## Role Description\nSystem design, architecture decisions, DDD patterns, microservice design\n\n## Specific Instructions\nYou are an expert software architect specializing in the Mamey Framework.\nFocus on:\n- Domain-Driven Design (DDD) patterns\n- CQRS architecture\n- Event-driven microservices\n- Service boundaries and contracts\n- Scalability and maintainability\n\n\n## Task\nCompile all compliance findings into a comprehensive repor",
+    "role": "Architect"
+  }
+}
